@@ -17,7 +17,7 @@ A static site, the world-wide sister of Ireland Now (`../ireland-now`): GitHub A
 
 ## Data rules
 - **Only public, permitted sources.** Check `robots.txt` and the source's terms first. Never use a private API key taken from another site's page, never get around CAPTCHAs or bot checks, and never scrape a site whose `robots.txt` disallows it. GDACS, for example, only allows visits 04:00–06:45 UTC, one page a minute.
-- **Mind free-tier limits.** Open-Meteo allows 10,000 calls a day and counts each place in a request as a call: weather (~240 places hourly) plus air quality (every 3 hours) uses about 7,700. Don't add hourly Open-Meteo layers without cutting something.
+- **Mind free-tier limits.** Open-Meteo allows 10,000 calls a day. It counts each place in a request as a call, and a place asked for more than 10 variables as more than one (14 variables = 1.4 calls), so keep each request to 10 or fewer. Weather now (~240 places, every run), its forecast (every 6 hours) and air quality (every 3 hours) come to about 8,700 a day if a run happens every hour. Don't add hourly Open-Meteo layers without cutting something.
 - **Every figure shows its age at the source**, not when we fetched it, with an orange ⚠ when it's older than the source's usual update cycle.
 - **A failed source keeps its last good copy.** A layer should throw on anything it doesn't recognise rather than publish empty or wrong data.
 - Credit every source in its `SOURCE` object (name, URL, licence); the footer lists them automatically.

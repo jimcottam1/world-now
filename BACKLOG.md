@@ -4,7 +4,7 @@ Ideas waiting to be built, roughly in priority order. Agents pick from here; the
 
 ## Not checked yet
 - **Disaster alerts (GDACS):** cyclone, flood and volcano alert levels. Its `robots.txt` only allows visits 04:00–06:45 UTC, one page a minute, so at most a once-a-day fetch in that window. Checked 8 Nov 2026.
-- **More cities:** weather for the biggest few cities per large country, if Open-Meteo's daily allowance leaves room (about 7,700 of 10,000 calls a day used now).
+- **More cities:** weather for the biggest few cities per large country, if Open-Meteo's daily allowance leaves room (about 8,700 of 10,000 calls a day if a run happens every hour; fewer at the current two-hourly runs).
 - **Volcano activity:** Smithsonian Global Volcanism Program weekly report.
 - **Daily rates for more currencies:** a source that allows passing rates on (ExchangeRate-API's free tier doesn't).
 
